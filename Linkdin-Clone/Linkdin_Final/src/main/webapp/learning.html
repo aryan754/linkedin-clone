@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LinkedIn Clone - Learning</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css" rel="stylesheet">
+    <style>
+        body {
+            background-color: #f8f9fa;
+            font-family: 'Arial', sans-serif;
+        }
+
+        .navbar {
+            background-color: #0077b5;
+        }
+
+        .navbar-brand,
+        .nav-link {
+            color: white !important;
+        }
+
+        .navbar-nav .nav-link:hover {
+            color: #ffd700 !important;
+        }
+
+        .course-card {
+            border: none;
+            border-radius: 10px;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+            margin-bottom: 20px;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .course-card:hover {
+            transform: scale(1.02);
+            box-shadow: 0 6px 20px rgba(0, 0, 0, 0.1);
+        }
+
+        .course-card-body {
+            padding: 20px;
+        }
+
+        .course-card-title {
+            font-size: 1.25rem;
+            font-weight: bold;
+            color: #0077b5;
+        }
+
+        .course-card-text {
+            font-size: 0.9rem;
+            color: #6c757d;
+        }
+
+        .course-card-footer {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding-top: 10px;
+        }
+
+        .btn-primary {
+            background-color: #0077b5;
+            border: none;
+            transition: background-color 0.3s ease;
+        }
+
+        .btn-primary:hover {
+            background-color: #005582;
+        }
+
+        .container {
+            max-width: 1200px;
+        }
+
+        .row {
+            margin-top: 30px;
+        }
+
+        .instructor-info {
+            font-size: 0.85rem;
+            color: #6c757d;
+        }
+
+        .course-duration {
+            font-size: 0.85rem;
+            color: #28a745;
+        }
+
+        .course-description {
+            font-size: 0.85rem;
+            color: #495057;
+        }
+
+        .badge-custom {
+            background-color: #28a745;
+        }
+
+        .card-body p {
+            margin-bottom: 0.8rem;
+        }
+
+        .card-footer span {
+            font-weight: 600;
+        }
+    </style>
+</head>
+
+<body>
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-light">
+        <div class="container-fluid">
+            <a class="navbar-brand" href="#">
+                <img src="https://tse3.mm.bing.net/th?id=OIP.7y88DqLREW8ApbxWuMBmzgHaEo&pid=Api&P=0&h=180" alt="Logo" width="140" height="90" class="d-inline-block align-text-top">
+            </a>
+        </div>
+    </nav>
+
+    <!-- Learning Section -->
+    <div class="container mt-4">
+        <h3 class="text-center mb-4" style="color: #0077b5;">LinkedIn Learning Courses</h3>
+        <div class="row">
+            <!-- Course 1 -->
+            <div class="col-md-4">
+                <div class="card course-card">
+                    <div class="card-body course-card-body">
+                        <h5 class="card-title course-card-title">Master JavaScript</h5>
+                        <p class="card-text course-card-text">Instructor: <strong>John Doe</strong></p>
+                        <p class="course-description">Learn JavaScript from scratch. Covers basic concepts like variables, loops, and functions. Advanced topics include asynchronous programming, ES6+, and working with APIs and frameworks like Node.js.</p>
+                        <p class="course-duration"><i class="fas fa-clock"></i> Duration: 3 hours</p>
+                        <p class="instructor-info"><i class="fas fa-user"></i> Instructor Experience: 10+ years in web development.</p>
+                    </div>
+                    <div class="card-footer course-card-footer">
+                        <span><strong>Beginner</strong></span>
+                        <a href="#" class="btn btn-primary btn-sm">Start Learning</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Course 2 -->
+            <div class="col-md-4">
+                <div class="card course-card">
+                    <div class="card-body course-card-body">
+                        <h5 class="card-title course-card-title">Advanced React</h5>
+                        <p class="card-text course-card-text">Instructor: <strong>Jane Smith</strong></p>
+                        <p class="course-description">A deep dive into React, including hooks, context API, JSX, routing with React Router, and optimizing performance with memoization. Learn to build complex, scalable applications.</p>
+                        <p class="course-duration"><i class="fas fa-clock"></i> Duration: 4 hours</p>
+                        <p class="instructor-info"><i class="fas fa-user"></i> Instructor Experience: Full-stack developer, React expert with 8+ years of teaching.</p>
+                    </div>
+                    <div class="card-footer course-card-footer">
+                        <span><strong>Intermediate</strong></span>
+                        <a href="#" class="btn btn-primary btn-sm">Start Learning</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Course 3 -->
+            <div class="col-md-4">
+                <div class="card course-card">
+                    <div class="card-body course-card-body">
+                        <h5 class="card-title course-card-title">Introduction to Machine Learning</h5>
+                        <p class="card-text course-card-text">Instructor: <strong>Michael Brown</strong></p>
+                        <p class="course-description">An introduction to the fundamentals of machine learning. Learn how to build, train, and deploy models using popular Python libraries such as TensorFlow and scikit-learn.</p>
+                        <p class="course-duration"><i class="fas fa-clock"></i> Duration: 5 hours</p>
+                        <p class="instructor-info"><i class="fas fa-user"></i> Instructor Experience: 12 years in data science and AI research.</p>
+                    </div>
+                    <div class="card-footer course-card-footer">
+                        <span><strong>Beginner</strong></span>
+                        <a href="#" class="btn btn-primary btn-sm">Start Learning</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Course 4 -->
+            <div class="col-md-4">
+                <div class="card course-card">
+                    <div class="card-body course-card-body">
+                        <h5 class="card-title course-card-title">UX/UI Design Fundamentals</h5>
+                        <p class="card-text course-card-text">Instructor: <strong>Olivia Johnson</strong></p>
+                        <p class="course-description">Learn the essentials of user experience and interface design. Understand design principles, wireframes, mockups, and high-fidelity prototypes.</p>
+                        <p class="course-duration"><i class="fas fa-clock"></i> Duration: 3.5 hours</p>
+                        <p class="instructor-info"><i class="fas fa-user"></i> Instructor Experience: UI/UX Designer with over 7 years of industry experience.</p>
+                    </div>
+                    <div class="card-footer course-card-footer">
+                        <span><strong>Beginner</strong></span>
+                        <a href="#" class="btn btn-primary btn-sm">Start Learning</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Course 5 (Java Course) -->
+            <div class="col-md-4">
+                <div class="card course-card">
+                    <div class="card-body course-card-body">
+                        <h5 class="card-title course-card-title">Master Java Programming</h5>
+                        <p class="card-text course-card-text">Instructor: <strong>Alice Davis</strong></p>
+                        <p class="course-description">Learn the fundamentals of Java programming. This course covers object-oriented programming concepts, Java syntax, control structures, and common libraries used in Java development.</p>
+                        <p class="course-duration"><i class="fas fa-clock"></i> Duration: 6 hours</p>
+                        <p class="instructor-info"><i class="fas fa-user"></i> Instructor Experience: Java developer with 10 years of experience in the field.</p>
+                    </div>
+                    <div class="card-footer course-card-footer">
+                        <span><strong>Beginner</strong></span>
+                        <a href="#" class="btn btn-primary btn-sm">Start Learning</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Course 6 -->
+            <div class="col-md-4">
+                <div class="card course-card">
+                    <div class="card-body course-card-body">
+                        <h5 class="card-title course-card-title">Data Analysis with Python</h5>
+                        <p class="card-text course-card-text">Instructor: <strong>John Lee</strong></p>
+                        <p class="course-description">Master data analysis with Python using libraries like Pandas, NumPy, and Matplotlib. Learn how to manipulate datasets and visualize data for insightful analysis.</p>
+                        <p class="course-duration"><i class="fas fa-clock"></i> Duration: 4.5 hours</p>
+                        <p class="instructor-info"><i class="fas fa-user"></i> Instructor Experience: Data analyst with over 6 years of experience in Python.</p>
+                    </div>
+                    <div class="card-footer course-card-footer">
+                        <span><strong>Advanced</strong></span>
+                        <a href="#" class="btn btn-primary btn-sm">Start Learning</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Scripts -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>

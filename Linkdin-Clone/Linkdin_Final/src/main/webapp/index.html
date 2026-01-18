@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta names="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LinkedIn Clone</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- Navbar starts here -->
+    <nav class="navbar bg-body-tertiary shadow-lg sticky-top">
+        <div class="container">
+            <a class="navbar-brand" href="#">
+                <img src="https://tse3.mm.bing.net/th?id=OIP.7y88DqLREW8ApbxWuMBmzgHaEo&pid=Api&P=0&h=180" alt="Logo" width="140" height="90" class="d-inline-block align-text-top">
+            </a>
+            <ul class="navbar justify-content-end navbar-custom">
+                <li class="nav-item me-4">
+                    <a class="nav-link" href="discover.html">Discover</a>
+                </li>
+                <li class="nav-item me-4">
+                    <a class="nav-link" href="people.html">People</a>
+                </li>
+                <li class="nav-item me-4">
+                    <a class="nav-link" href="learning.html">Learning</a>
+                </li>
+                <li class="nav-item me-4">
+                    <a class="nav-link" href="job.html">Jobs</a>
+                </li>
+                <li class="nav-item me-4">
+                    <a class="nav-link" href="signin.html">Join now</a>
+                </li>
+                <div class=" ms-5 ">
+                  <a href="signin.html" ><button type="button" class="btn btn-outline-primary rounded-pill button-custom ">Sign up</button></a>
+                </div>
+            </ul>
+
+        </div>
+
+
+    </nav>
+
+    <!-- content starts here -->
+    <div class="container mt-5">
+        <div class="row">
+            <div class=" col-lg-6 col-md-12 content-div">
+                <h1 class="display-5" style="color: #8f5849;">Welcome to your <br>professional community. </h1>
+               <div class="form-input mt-4">
+    <form action="LoginServlet" method="POST">
+        <input class="form-control border-3" id="email" name="email" style="width: 70%;" type="text"
+            autocomplete="off" placeholder="Email or phone number" aria-label="default input example" required>
+        <input class="form-control border-3 mt-2" id="password" name="password" style="width: 70%;" type="password"
+            placeholder="Password" aria-label="default input example" required>
+        <p class="mt-2 forgot-pass">Forgot password?</p>
+        <button style="width: 70%;" type="submit" class="btn btn-primary rounded-pill p-3">Sign in</button>
+    </form>
+</div>
+
+            </div>
+            <div class="col-lg-6 col-md-12">
+                <img src="https://pbs.twimg.com/profile_images/1593928195861934080/Dtz7xfKw_400x400.jpg" width="700" height="560" class="homeImg" alt="home-banner">
+
+            </div>
+        </div>
+    </div>
+    
+    
+    <!-- people section starts here -->
+
+    <div class="container" id="people" style="background-color: #F5F5F5; max-width:100%">
+        <div class="row">
+            <div class="col-lg-6 col-md-12  mt-5 first-column">
+                <h4 class="display-5" style="color: #8f5849;">Let the right people know <br> you’re open to work</h4>
+                <p class="display-5 people-custom">With the Open To Work feature, you can <br> privately tell recruiters
+                    or publicly share <br> with the LinkedIn community that you are looking for new job opportunities.
+                </p>
+            </div>
+            <div class="col-lg-6 col-md-12 second-column">
+                <div class="ms-5">
+                    <img style="width: 75%;" src="https://a.fsdn.com/con/app/proj/linkedin-jobs.s/screenshots/Screen%20Shot%202022-08-17%20at%205.07.58%20PM.png/max/max/1" alt="" srcset="">
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- join our colleagues starts here -->
+
+    <div class="container-fluid" id="learning">
+        <div class="row">
+            <div class="col-lg-12 ps-5">
+                <p class="display-5 colleagues-custom">Join your colleagues, classmates, and friends on <br> LinkedIn.
+                </p>
+                <a href="index.html"><button type="button" class="btn btn-primary rounded-pill button-custom mt-3">Get started</button></a>
+            </div>
+        </div>
+    </div>
+
+    <!-- footer starts here -->
+    <footer class="bg-black text-white pt-5 pb-5 footer-custom" id="footer">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-2">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTgMfuUMAiv6n-DFXbk59BNSlui2s8oxJqWag&s" alt="Logo" alt="Logo" width="150" height="65" class="d-inline-block align-text-top">
+                </div>
+                <div class="col-md-3">
+                    <div class="footer-section">
+                        <ul>
+                            <li><strong> General</strong></li>
+                            <li>Sign Up</li>
+                            <li>About</li>
+                            <li>Blog</li>
+                            <li>Help center</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="col-md-3">
+                    <div class="footer-section">
+                        <ul>
+                            <li><strong> Browse LinkedIn</strong></li>
+                            <li>Learning</li>
+                            <li>Jobs</li>
+                            <li>Salary</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="col-md-3">
+                    <div class="footer-section">
+                        <ul>
+                            <li><strong> Business Solutions</strong></li>
+                            <li>Talent</li>
+                            <li>Marketing</li>
+                            <li>Sales</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            
+        </div>
+    </footer>
+   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+   <script>
+        // Function to handle sign-in validation
+        function signInAlert() {
+            let email = document.getElementById("email");
+            let password = document.getElementById("password");
+            
+            // Check if both email and password fields are filled
+            if (email.value === "" || password.value === "") {
+                alert("Please enter both email and password to Sign In.");
+                return false; 
+            } else {
+                alert("Welcome, " + email.value + "!");
+                email.value = "";
+                password.value = "";
+                return true;
+            }
+        }
+    </script>
+    
+    
+</body>
+
+</html>

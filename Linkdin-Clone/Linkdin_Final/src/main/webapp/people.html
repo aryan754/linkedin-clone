@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LinkedIn Clone - People</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css" rel="stylesheet">
+    <style>
+        body {
+            background-color: #f8f9fa;
+            font-family: 'Arial', sans-serif;
+        }
+        .navbar {
+            background-color: #0077b5;
+        }
+        .navbar-brand, .nav-link {
+            color: white !important;
+        }
+        .navbar-nav .nav-link:hover {
+            color: #ffd700 !important;
+        }
+        .card {
+            border: none;
+            border-radius: 10px;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+            margin-bottom: 20px;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        .card:hover {
+            transform: scale(1.02);
+            box-shadow: 0 6px 20px rgba(0, 0, 0, 0.1);
+        }
+        .card-body {
+            padding: 20px;
+        }
+        .card-title {
+            font-size: 1.25rem;
+            font-weight: bold;
+            color: #0077b5;
+        }
+        .card-text {
+            font-size: 0.9rem;
+            color: #6c757d;
+        }
+        .btn-primary {
+            background-color: #0077b5;
+            border: none;
+            transition: background-color 0.3s ease;
+        }
+        .btn-primary:hover {
+            background-color: #005582;
+        }
+        .container {
+            max-width: 1100px;
+        }
+        .row {
+            margin-top: 30px;
+        }
+        .col-md-4 {
+            display: flex;
+            justify-content: center;
+        }
+        .avatar {
+            width: 60px;
+            height: 60px;
+            border-radius: 50%;
+            object-fit: cover;
+            margin-right: 20px;
+        }
+        .location {
+            font-size: 0.85rem;
+            color: #6c757d;
+        }
+        .bio {
+            font-size: 0.85rem;
+            color: #495057;
+        }
+        .skills {
+            font-size: 0.85rem;
+            color: #0077b5;
+        }
+        .social-icons i {
+            margin: 0 10px;
+            color: #0077b5;
+        }
+        .social-icons i:hover {
+            color: #005582;
+        }
+        .card-header {
+            display: flex;
+            align-items: center;
+            padding: 10px;
+        }
+    </style>
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-light">
+        <div class="container-fluid">
+            <a class="navbar-brand" href="#">
+                <img src="https://tse3.mm.bing.net/th?id=OIP.7y88DqLREW8ApbxWuMBmzgHaEo&pid=Api&P=0&h=180" alt="Logo" width="140" height="90" class="d-inline-block align-text-top">
+            </a>
+        </div>
+    </nav>
+
+    <!-- People Section -->
+    <div class="container mt-4">
+        <h3 class="text-center mb-4" style="color: #0077b5;">People You May Know</h3>
+        <div class="row">
+            <!-- Person 1 -->
+            <div class="col-md-4">
+                <div class="card">
+                    <div class="card-header">
+                        <img src="https://randomuser.me/api/portraits/men/11.jpg" alt="Person 1" class="avatar">
+                        <div>
+                            <h5 class="card-title">John Doe</h5>
+                            <p class="card-text">Software Engineer at Google</p>
+                        </div>
+                    </div>
+                    <div class="card-body">
+                        <p class="bio">Passionate about developing innovative software solutions, loves AI, and has a knack for problem-solving.</p>
+                        <p class="location"><i class="fas fa-map-marker-alt"></i> Mountain View, CA</p>
+                        <p class="skills"><i class="fas fa-cogs"></i> JavaScript, Python, React</p>
+                        <button class="btn btn-primary btn-sm">Connect</button>
+                    </div>
+                    <div class="card-footer text-center">
+                        <div class="social-icons">
+                            <i class="fab fa-linkedin"></i>
+                            <i class="fab fa-github"></i>
+                            <i class="fab fa-twitter"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Person 2 -->
+            <div class="col-md-4">
+                <div class="card">
+                    <div class="card-header">
+                        <img src="https://randomuser.me/api/portraits/women/12.jpg" alt="Person 2" class="avatar">
+                        <div>
+                            <h5 class="card-title">Jane Smith</h5>
+                            <p class="card-text">Data Scientist at Facebook</p>
+                        </div>
+                    </div>
+                    <div class="card-body">
+                        <p class="bio">Data enthusiast, with a strong background in machine learning and statistical analysis. Always seeking new insights.</p>
+                        <p class="location"><i class="fas fa-map-marker-alt"></i> Menlo Park, CA</p>
+                        <p class="skills"><i class="fas fa-cogs"></i> R, SQL, Machine Learning</p>
+                        <button class="btn btn-primary btn-sm">Connect</button>
+                    </div>
+                    <div class="card-footer text-center">
+                        <div class="social-icons">
+                            <i class="fab fa-linkedin"></i>
+                            <i class="fab fa-github"></i>
+                            <i class="fab fa-twitter"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Person 3 -->
+            <div class="col-md-4">
+                <div class="card">
+                    <div class="card-header">
+                        <img src="https://randomuser.me/api/portraits/men/9.jpg" alt="Person 3" class="avatar">
+                        <div>
+                            <h5 class="card-title">Michael Brown</h5>
+                            <p class="card-text">UX Designer at Apple</p>
+                        </div>
+                    </div>
+                    <div class="card-body">
+                        <p class="bio">Expert in designing intuitive and user-friendly interfaces, with a focus on customer-centric design principles.</p>
+                        <p class="location"><i class="fas fa-map-marker-alt"></i> Cupertino, CA</p>
+                        <p class="skills"><i class="fas fa-cogs"></i> Figma, Sketch, User Research</p>
+                        <button class="btn btn-primary btn-sm">Connect</button>
+                    </div>
+                    <div class="card-footer text-center">
+                        <div class="social-icons">
+                            <i class="fab fa-linkedin"></i>
+                            <i class="fab fa-github"></i>
+                            <i class="fab fa-twitter"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Person 4 -->
+            <div class="col-md-4">
+                <div class="card">
+                    <div class="card-header">
+                        <img src="https://randomuser.me/api/portraits/women/8.jpg" alt="Person 4" class="avatar">
+                        <div>
+                            <h5 class="card-title">Olivia Johnson</h5>
+                            <p class="card-text">Marketing Specialist at Amazon</p>
+                        </div>
+                    </div>
+                    <div class="card-body">
+                        <p class="bio">Passionate about digital marketing and SEO optimization, loves creating impactful marketing campaigns.</p>
+                        <p class="location"><i class="fas fa-map-marker-alt"></i> Seattle, WA</p>
+                        <p class="skills"><i class="fas fa-cogs"></i> SEO, Digital Marketing, Content Strategy</p>
+                        <button class="btn btn-primary btn-sm">Connect</button>
+                    </div>
+                    <div class="card-footer text-center">
+                        <div class="social-icons">
+                            <i class="fab fa-linkedin"></i>
+                            <i class="fab fa-github"></i>
+                            <i class="fab fa-twitter"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Person 5 -->
+            <div class="col-md-4">
+                <div class="card">
+                    <div class="card-header">
+                        <img src="https://randomuser.me/api/portraits/men/7.jpg" alt="Person 5" class="avatar">
+                        <div>
+                            <h5 class="card-title">David Wilson</h5>
+                            <p class="card-text">Cybersecurity Expert at Microsoft</p>
+                        </div>
+                    </div>
+                    <div class="card-body">
+                        <p class="bio">Expert in threat detection, penetration testing, and ensuring top-notch security for large enterprises.</p>
+                        <p class="location"><i class="fas fa-map-marker-alt"></i> Redmond, WA</p>
+                        <p class="skills"><i class="fas fa-cogs"></i> Cybersecurity, Ethical Hacking, Risk Management</p>
+                        <button class="btn btn-primary btn-sm">Connect</button>
+                    </div>
+                    <div class="card-footer text-center">
+                        <div class="social-icons">
+                            <i class="fab fa-linkedin"></i>
+                            <i class="fab fa-github"></i>
+                            <i class="fab fa-twitter"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Person 6 -->
+            <div class="col-md-4">
+                <div class="card">
+                    <div class="card-header">
+                        <img src="https://randomuser.me/api/portraits/women/5.jpg" alt="Person 6" class="avatar">
+                        <div>
+                            <h5 class="card-title">Sophia Brown</h5>
+                            <p class="card-text">Product Manager at Tesla</p>
+                        </div>
+                    </div>
+                    <div class="card-body">
+                        <p class="bio">Specializes in bringing innovative products to market with a focus on electric vehicle technology.</p>
+                        <p class="location"><i class="fas fa-map-marker-alt"></i> Palo Alto, CA</p>
+                        <p class="skills"><i class="fas fa-cogs"></i> Product Management, Agile, EV Technology</p>
+                        <button class="btn btn-primary btn-sm">Connect</button>
+                    </div>
+                    <div class="card-footer text-center">
+                        <div class="social-icons">
+                            <i class="fab fa-linkedin"></i>
+                            <i class="fab fa-github"></i>
+                            <i class="fab fa-twitter"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Person 7 -->
+            <div class="col-md-4">
+                <div class="card">
+                    <div class="card-header">
+                        <img src="https://randomuser.me/api/portraits/men/5.jpg" alt="Person 7" class="avatar">
+                        <div>
+                            <h5 class="card-title">James Taylor</h5>
+                            <p class="card-text">Data Engineer at Spotify</p>
+                        </div>
+                    </div>
+                    <div class="card-body">
+                        <p class="bio">Building scalable data pipelines, loves working with big data technologies and analytics.</p>
+                        <p class="location"><i class="fas fa-map-marker-alt"></i> Stockholm, SE</p>
+                        <p class="skills"><i class="fas fa-cogs"></i> SQL, Hadoop, Python</p>
+                        <button class="btn btn-primary btn-sm">Connect</button>
+                    </div>
+                    <div class="card-footer text-center">
+                        <div class="social-icons">
+                            <i class="fab fa-linkedin"></i>
+                            <i class="fab fa-github"></i>
+                            <i class="fab fa-twitter"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Person 8 -->
+            <div class="col-md-4">
+                <div class="card">
+                    <div class="card-header">
+                        <img src="https://randomuser.me/api/portraits/women/4.jpg" alt="Person 8" class="avatar">
+                        <div>
+                            <h5 class="card-title">Emily Davis</h5>
+                            <p class="card-text">Marketing Director at Adobe</p>
+                        </div>
+                    </div>
+                    <div class="card-body">
+                        <p class="bio">Strategic marketing leader with a passion for creative campaigns and digital transformation.</p>
+                        <p class="location"><i class="fas fa-map-marker-alt"></i> San Jose, CA</p>
+                        <p class="skills"><i class="fas fa-cogs"></i> Digital Marketing, Content Creation, SEO</p>
+                        <button class="btn btn-primary btn-sm">Connect</button>
+                    </div>
+                    <div class="card-footer text-center">
+                        <div class="social-icons">
+                            <i class="fab fa-linkedin"></i>
+                            <i class="fab fa-github"></i>
+                            <i class="fab fa-twitter"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Person 9 -->
+            <div class="col-md-4">
+                <div class="card">
+                    <div class="card-header">
+                        <img src="https://randomuser.me/api/portraits/men/6.jpg" alt="Person 9" class="avatar">
+                        <div>
+                            <h5 class="card-title">Daniel Martinez</h5>
+                            <p class="card-text">Software Developer at Oracle</p>
+                        </div>
+                    </div>
+                    <div class="card-body">
+                        <p class="bio">Skilled in Java and cloud technologies, passionate about building scalable and efficient systems.</p>
+                        <p class="location"><i class="fas fa-map-marker-alt"></i> Redwood City, CA</p>
+                        <p class="skills"><i class="fas fa-cogs"></i> Java, Cloud Computing, Microservices</p>
+                        <button class="btn btn-primary btn-sm">Connect</button>
+                    </div>
+                    <div class="card-footer text-center">
+                        <div class="social-icons">
+                            <i class="fab fa-linkedin"></i>
+                            <i class="fab fa-github"></i>
+                            <i class="fab fa-twitter"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Scripts -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

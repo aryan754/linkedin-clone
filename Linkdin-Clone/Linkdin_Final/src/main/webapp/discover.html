@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LinkedIn Clone - Discover</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css">
+    <style>
+        body {
+            background-color: #f8f9fa;
+            font-family: 'Arial', sans-serif;
+        }
+        .navbar {
+            background: linear-gradient(90deg, #0077b5, #005582);
+            border-radius: 0 0 10px 10px;
+        }
+        .navbar-brand, .nav-link {
+            color: white !important;
+        }
+        .nav-link:hover {
+            color: #ffd700 !important;
+        }
+        .discover-card {
+            background: #ffffff;
+            padding: 25px;
+            border-radius: 15px;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+            margin-bottom: 20px;
+            transition: transform 0.3s ease-in-out, box-shadow 0.3s ease;
+        }
+        .discover-card:hover {
+            transform: scale(1.03);
+            box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+        }
+        .discover-card h5 {
+            color: #0077b5;
+            font-weight: bold;
+        }
+        .btn-primary {
+            background-color: #0077b5;
+            border: none;
+            transition: background-color 0.3s ease;
+        }
+        .btn-primary:hover {
+            background-color: #005582;
+        }
+        a {
+            color: #0077b5;
+            text-decoration: none;
+        }
+        a:hover {
+            color: #005582;
+        }
+        .list-group-item {
+            background-color: #f9f9f9;
+            border: none;
+            border-bottom: 1px solid #ddd;
+        }
+        .list-group-item:hover {
+            background-color: #e9ecef;
+        }
+        .container {
+            max-width: 900px;
+        }
+        .mt-4 {
+            margin-top: 30px;
+        }
+    </style>
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg">
+        <div class="container-fluid">
+            <a class="navbar-brand" href="#">
+                <img src="https://tse3.mm.bing.net/th?id=OIP.7y88DqLREW8ApbxWuMBmzgHaEo&pid=Api&P=0&h=180" alt="Logo" width="140" height="90" class="d-inline-block align-text-top">
+            </a>
+        </div>
+    </nav>
+
+    <!-- Discover Section -->
+    <div class="container mt-4">
+        <div class="row">
+            <div class="col-md-8 mx-auto">
+                <div class="discover-card">
+                    <h5>Trending Topics</h5>
+                    <ul class="list-group">
+                        <li class="list-group-item">AI & Machine Learning</li>
+                        <li class="list-group-item">Cybersecurity Trends</li>
+                        <li class="list-group-item">Remote Work Revolution</li>
+                        <li class="list-group-item">Blockchain & Cryptocurrency</li>
+                    </ul>
+                </div>
+                <div class="discover-card">
+                    <h5>Suggested Connections</h5>
+                    <p><strong>John Doe</strong> - Software Engineer at Google <button class="btn btn-primary btn-sm ms-2">Connect</button></p>
+                    <p><strong>Jane Smith</strong> - Data Scientist at Facebook <button class="btn btn-primary btn-sm ms-2">Connect</button></p>
+                    <p><strong>Michael Brown</strong> - UX Designer at Apple <button class="btn btn-primary btn-sm ms-2">Connect</button></p>
+                </div>
+                <div class="discover-card">
+                    <h5>Industry News</h5>
+                    <p><strong>Bridgewater Predicts Short-Term Tech Stock Correction</strong> - Bridgewater Associates anticipates a short-term decline in tech stock prices due to Chinese startup DeepSeek's new AI models but believes it will benefit the industry in the long run. <a href="https://www.reuters.com/technology/bridgewater-sees-short-term-correction-tech-stocks-bullish-deepseek-impact-2025-01-28/" target="_blank">Read more...</a></p>
+                    <p><strong>DeepSeek's AI Model Sparks Industry Debate</strong> - DeepSeek's R1 AI model, which competes closely with OpenAI's models at a lower cost, has led to significant market reactions and discussions about global AI competition. <a href="https://nymag.com/intelligencer/article/deepseek-r1-ai-panic-impact-commentary-analysis.html" target="_blank">Read more...</a></p>
+                    <p><strong>Overview of Chinese AI Models</strong> - DeepSeek's R1 model has caused a stir in the AI industry, highlighting China's advancements in AI technology. <a href="https://apnews.com/article/92d10dc20e3110b2774a5bc8f976e8f9" target="_blank">Read more...</a></p>
+                    <p><strong>DeepSeek Challenges US Tech Giants</strong> - Chinese startup DeepSeek has introduced an AI assistant that rivals ChatGPT, leading to significant market impacts and discussions about the future of AI. <a href="https://www.thetimes.co.uk/article/deepseek-ai-stock-markets-china-us-lvt23xnt5" target="_blank">Read more...</a></p>
+
+                    <!-- Additional News Items -->
+                    <p><strong>Meta's New AI-Powered Virtual Assistant for Work</strong> - Meta announces a new AI-powered virtual assistant designed to help businesses automate tasks like scheduling, data analysis, and customer support. <a href="https://www.theverge.com/2025/01/meta-ai-virtual-assistant-announcement" target="_blank">Read more...</a></p>
+                    <p><strong>Google Cloud Expands Data Centers Globally</strong> - Google Cloud expands its global infrastructure with new data centers in Asia and Europe to cater to increasing demand for cloud services, especially in AI and machine learning. <a href="https://www.cnbc.com/2025/01/google-cloud-expansion.html" target="_blank">Read more...</a></p>
+                    <p><strong>Microsoft Invests $10 Billion in OpenAI</strong> - Microsoft increases its investment in OpenAI, securing exclusive access to the latest AI models, as part of its broader strategy to dominate the cloud AI space. <a href="https://www.bbc.com/news/technology-2025-microsoft-openai-investment" target="_blank">Read more...</a></p>
+                    <p><strong>Amazon's New Quantum Computing Service for Developers</strong> - Amazon Web Services (AWS) introduces a new quantum computing service aimed at helping developers create next-gen algorithms and solutions for AI and cybersecurity. <a href="https://www.techcrunch.com/2025/01/aws-quantum-computing-developers" target="_blank">Read more...</a></p>
+                    <p><strong>Apple's Move into AR Glasses</strong> - Apple is reportedly close to releasing its first augmented reality (AR) glasses, expected to revolutionize the consumer tech market with integrated AI features. <a href="https://www.wsj.com/articles/apple-ar-glasses-release-2025-01-30" target="_blank">Read more...</a></p>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
